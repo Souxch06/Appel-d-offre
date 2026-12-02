@@ -1,32 +1,93 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-<head>
-    <link href="css/prestations.css" rel="stylesheet" type="text/css"/>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-   <div class="header">
-        <h1>Aura Tech</h1>
-        <div>
-            <nav aria-label="Navigation principale">
-            <div id="menu-navigation" class="menu-navigation">
-                <a href="index.html">Accueil</a>
-                <a href="prestation.html">Prestations</a>
-                <a href="partenaires.html">Partenaires</a>
-            </div>
-        </nav>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aura Tech - Magasin informatique</title>
+    <link rel="stylesheet" href="css/index.css" />
+  </head>
+  <body>
+    <header>
+      <img src="image/logo.png" alt="Logo Aura Tech" />
+      <h1>Aura Tech</h1>
+    </header>
+
+    <nav aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="prestation.html">Prestations</a>
+      <a href="#partenaires">Partenaires</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+      <section class="presentation">
+        <h2>Votre magasin informatique à Craco</h2>
+        <p>
+          Ordinateurs, téléphones et accessoires. Passez en magasin pour
+          trouver le matériel adapté ou obtenir un conseil.
+        </p>
+        <a class="bouton" href="tel:+33472670000">Nous appeler</a>
+      </section>
+
+      <section class="produits">
+        <h2>Nos produits</h2>
+        <div class="liste-produits">
+          <article>
+            <h3>Ordinateurs</h3>
+            <p>Ordinateurs portables, postes fixes et accessoires.</p>
+          </article>
+          <article>
+            <h3>Téléphones</h3>
+            <p>Smartphones et accessoires.</p>
+          </article>
+          <article>
+            <h3>Jeux et audio</h3>
+            <p>Casques, manettes et matériel de jeu.</p>
+          </article>
         </div>
-    </div>
-<a href="image/logoaurathec.png"><img class="logo" src="image/logoaurathec.png" alt="Logo Aura-Tech"></a>  
-<p>
-    <h1>Bienvenue sur le site d'Aura Tech</h1>
-    <p>Nous sommes un prestataire de services informatiques de confiance.</p>
-    <p>Nous sommes une SAS</p>
-    <p>Nous sommes situés à Craco en France</p>
-    <p>TELEPHONE : 04 72 67 00 00 </p>
-    <p>addresse email: contact@aura-tech-fictif.fr</p>
-</p> 
-</body>
+      </section>
+
+      <section class="services">
+        <h2>Nos services</h2>
+        <p>
+          Nous proposons l'installation, la configuration et la maintenance
+          de votre matériel informatique.
+        </p>
+        <a href="prestation.html">Voir toutes nos prestations</a>
+      </section>
+
+      <section id="partenaires">
+        <h2>Nos partenaires</h2>
+        <p>
+          Nous travaillons avec des marques et fournisseurs de matériel
+          informatique. Contactez-nous pour connaître les produits disponibles.
+        </p>
+      </section>
+
+      <section id="contact">
+        <h2>Nous contacter</h2>
+        <p>Aura Tech, à Craco en France.</p>
+        <div class="contact-links">
+          <a href="tel:+33472670000">04 72 67 00 00</a>
+          <a href="mailto:contact@aura-tech-fictif.fr">contact@aura-tech-fictif.fr</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-content">
+        <div>
+          <strong>Aura Tech</strong>
+          <p>Solutions informatiques innovantes</p>
+        </div>
+        <div class="footer-contact">
+          <a href="tel:+33472670000">04 72 67 00 00</a>
+          <a href="mailto:contact@aura-tech-fictif.fr">
+            contact@aura-tech-fictif.fr
+          </a>
+        </div>
+      </div>
+      <p class="copyright">&copy; 2026 Aura Tech — Tous droits réservés</p>
+    </footer>
+  </body>
 </html>
