@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Aura Tech : Contact et rendez-vous</title>
+    <link rel="stylesheet" href="css/contact.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header">
+        <div class="logo">
+          <img src="image/logo.png" alt="Logo d'Aura Tech" />
+        </div>
+        <h1>Aura Tech</h1>
+        <p class="badge">Solutions informatiques innovantes</p>
+        <p class="badge">Services de qualité</p>
+      </div>
+    </header>
+    <nav aria-label="Navigation principale">
+      <div class="nav">
+        <a href="index.html">Accueil</a>
+        <a href="prestation.html">Prestations</a>
+        <a href="partenaire.html">Partenaires</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </div>
+    </nav>
+    <main>
+      <section class="contact-card">
+        <h2>Contact et rendez-vous</h2>
+        <p>
+          Décrivez votre besoin et indiquez le créneau qui vous conviendrait.
+        </p>
+        <p class="contact-notice">
+          Par manque de moyens techniques, la prise de rendez-vous n'est pas
+          disponible pour le moment.
+        </p>
+        <form>
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="nom">Nom complet</label>
+              <input id="nom" name="nom" autocomplete="name" required />
+            </div>
+            <div class="form-field">
+              <label for="email">Adresse e-mail</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                required
+              />
+            </div>
+            <div class="form-field">
+              <label for="telephone">Téléphone (facultatif)</label>
+              <input
+                id="telephone"
+                name="telephone"
+                type="tel"
+                autocomplete="tel"
+              />
+            </div>
+            <div class="form-field">
+              <label for="motif">Motif du rendez-vous</label>
+              <select id="motif" name="motif" required>
+                <option value="" selected disabled>Choisissez un motif</option>
+                <option>Conseil et achat de matériel</option>
+                <option>Installation ou configuration</option>
+                <option>Dépannage ou maintenance</option>
+                <option>Autre demande</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="date">Date souhaitée</label>
+              <input id="date" name="date" type="date" required />
+            </div>
+            <div class="form-field">
+              <label for="heure">Heure souhaitée</label>
+              <input id="heure" name="heure" type="time" required />
+            </div>
+            <div class="form-field form-field-wide">
+              <label for="message">Votre message (facultatif)</label>
+              <textarea id="message" name="message" rows="4"></textarea>
+            </div>
+          </div>
+          <button class="submit-button" type="submit" disabled>
+            Prise de rendez-vous indisponible
+          </button>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <div class="footer-content">
+        <div>
+          <strong>Aura Tech</strong>
+          <p>Solutions informatiques innovantes</p>
+        </div>
+        <div class="footer-contact">
+          <a href="tel:+33472670000">04 72 67 00 00</a>
+          <a href="mailto:contact@aura-tech-fictif.fr"
+            >contact@aura-tech-fictif.fr</a
+          >
+        </div>
+      </div>
+      <p class="copyright">&copy; 2026 Aura Tech — Tous droits réservés</p>
+    </footer>
+  </body>
+</html>

@@ -65,8 +65,7 @@ nav a:focus-visible {
 }
 
 main {
-  width: 90%;
-  max-width: 1000px;
+  width: 1000px;
   margin: 35px auto;
 }
 
@@ -86,20 +85,6 @@ section h2 {
 .presentation {
   padding: 30px;
   border-left: 4px solid #09091c;
-}
-
-.bouton {
-  display: inline-block;
-  padding: 9px 14px;
-  background-color: #09091c;
-  color: white;
-  text-decoration: none;
-  border-radius: 6.7px;
-}
-
-.bouton:hover {
-  transform: translateY(-2px);
-  background-color: #444444;
 }
 
 .badge {
@@ -159,17 +144,6 @@ section h2 {
   background-color: #444444;
 }
 
-#contact a {
-  text-decoration: none; 
-  color : #09091c;
-}
-
-.contact-links {
-  display: flex;
-  flex-direction: column;
-  gap: 5px;
-}
-
 footer {
   padding: 24px 5% 15px;
   background-color: #09091c;
@@ -217,42 +191,4 @@ footer a:hover {
   color: #aeb1bc;
   font-size: 0.85rem;
   text-align: center;
-}
-
-@media (max-width: 600px) {
-  .header {
-    flex-wrap: wrap;
-    justify-content: center;
-    text-align: center;
-  }
-
-  header h1 {
-    margin: 0;
-  }
-
-  .badge {
-    min-height: 34px;
-    padding: 7px 12px;
-    font-size: 0.78rem;
-  }
-
-  nav {
-    flex-wrap: wrap;
-  }
-
-  .liste-produits {
-    flex-direction: column;
-  }
-
-  .contact-links {
-    overflow-wrap: anywhere;
-  }
-
-  .footer-content {
-    flex-direction: column;
-  }
-
-  .footer-contact {
-    text-align: left;
-  }
 }

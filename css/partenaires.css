@@ -1,55 +1,64 @@
 .partners {
-  display: flex;
-  align-items: center;
+  text-align: center;
+}
+
+.partners h2 {
+  margin-bottom: 10px;
+}
+
+.partners > p {
+  max-width: 620px;
+  margin: 0 auto 28px;
+  color: #626b7a;
+  line-height: 1.6;
 }
 
 .partner-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
   width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
 }
 
 .partner-card {
   display: flex;
   align-items: center;
   justify-content: center;
-  min-height: 150px;
-  padding: 20px;
-  border: 2px dashed #c5c9d3;
-  border-radius: 10px;
-  color : #303746;
+  min-height: 160px;
+  padding: 24px;
+  border: 1px solid #e1e5ed;
+  border-radius: 14px;
+  background-color: #fbfcff;
+  color: #303746;
   font-weight: 700;
   text-align: center;
   text-decoration: none;
-  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
 }
 
 .partner-card:hover,
 .partner-card:focus-visible {
-  border-color: #09091c;
-  box-shadow: 0 8px 20px rgba(9, 9, 28, 0.12);
+  border-color: #aeb8cc;
+  box-shadow: 0 10px 24px rgba(9, 9, 28, 0.1);
   color: #09091c;
-  outline: none;
   transform: translateY(-3px);
+}
+
+.partner-card:focus-visible {
+  outline: 3px solid #7888a7;
+  outline-offset: 3px;
 }
 
 .partner-card img {
   display: block;
   max-width: 100%;
-  max-height: 100px;
+  max-height: 90px;
   object-fit: contain;
-}
-
-@media (max-width: 700px) {
-  .partner-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 14px;
-  }
-
-  .partner-card {
-    min-height: 120px;
-  }
 }
 
 /* _____________________________________________________________________________________________ */
@@ -143,8 +152,7 @@ nav a:focus-visible {
 
 main {
   flex: 1 0 auto;
-  width: 90%;
-  max-width: 1000px;
+  width: 1000px;
   margin: 35px auto;
 }
 
@@ -297,43 +305,4 @@ footer a:hover {
   color: #aeb1bc;
   font-size: 0.85rem;
   text-align: center;
-}
-
-@media (max-width: 600px) {
-  .header {
-    flex-wrap: wrap;
-    justify-content: center;
-    text-align: center;
-  }
-
-  header h1 {
-    margin: 0;
-  }
-
-  .badge {
-    min-height: 34px;
-    padding: 7px 12px;
-    font-size: 0.78rem;
-  }
-
-  nav,
-  nav .nav {
-    flex-wrap: wrap;
-  }
-
-  .liste-produits {
-    flex-direction: column;
-  }
-
-  .contact-links {
-    overflow-wrap: anywhere;
-  }
-
-  .footer-content {
-    flex-direction: column;
-  }
-
-  .footer-contact {
-    text-align: left;
-  }
 }
